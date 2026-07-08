@@ -1,0 +1,6 @@
+{
+  "name": "Professional Painters",
+  "description": "A production-ready luxury cinematic website for Professional Painters, featuring an admin portal, interactive before-after galleries, dynamic branching, custom quote calculators, and integrated Firebase operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
